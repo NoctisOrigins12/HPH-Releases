@@ -20,4 +20,8 @@ Si usabas una versión portátil o de prueba, instala esta edición una vez y us
 El cliente de ArcaneMP se actualiza por separado. El instalador no incluye el juego ni modifica sus archivos.
 
 
-Este repositorio solo distribuye el launcher. Los archivos «Source code» generados por GitHub contienen únicamente la documentación. El código fuente del proyecto es privado.
+## Voz HPH experimental
+
+Con el juego y ArcaneMP cerrados, pulsa **Entrar al castillo**. En ArcaneMP 1.19.3 compatible podrás aceptar la instalación automática del vocabulario de 140 nombres. Este cambio opcional modifica ArcaneMPClient.dll para todas las sesiones de ese cliente e invalida su firma original. ArcaneMP podría rechazarlo. El reconocimiento en partida está pendiente de validación. Para conservar el cliente oficial elige No. Para restaurar la copia original, cierra ArcaneMP y el juego y usa **Ajustes → Voz HPH**.
+
+Los archivos «Source code» generados por GitHub contienen únicamente la documentación. El código fuente del proyecto es privado.
