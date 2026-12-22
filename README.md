@@ -17,11 +17,14 @@ El launcher comprueba las versiones publicadas al abrirse y verifica la firma de
 
 Si usabas una versión portátil o de prueba, instala esta edición una vez y usa el acceso del menú Inicio. No necesitas una cuenta de GitHub para descargarla.
 
-El cliente de ArcaneMP se actualiza por separado. El instalador no incluye el juego ni modifica sus archivos.
+El cliente de ArcaneMP se actualiza por separado. El instalador no incluye el juego.
 
+## Cliente oficial
 
-## Voz HPH experimental
+Hemos retirado el parche de voz y su opción de Ajustes.
 
-Con el juego y ArcaneMP cerrados, pulsa **Entrar al castillo**. En ArcaneMP 1.19.3 compatible podrás aceptar la instalación automática del vocabulario de 140 nombres. Este cambio opcional modifica ArcaneMPClient.dll para todas las sesiones de ese cliente e invalida su firma original. ArcaneMP podría rechazarlo. El reconocimiento en partida está pendiente de validación. Para conservar el cliente oficial elige No. Para restaurar la copia original, cierra ArcaneMP y el juego y usa **Ajustes → Voz HPH**.
+Si lo usabas, cierra el juego y ArcaneMP y pulsa Entrar al castillo. El launcher restaurará la copia oficial de ArcaneMP 1.19.3 si es válida. Si falta o está dañada, tendrás que reparar el cliente oficial.
 
-Los archivos «Source code» generados por GitHub contienen únicamente la documentación. El código fuente del proyecto es privado.
+El nuevo reconocimiento sigue en pruebas. Algunas fórmulas de mods pueden quedar sin voz temporalmente.
+
+El código fuente del proyecto sigue siendo privado. Los archivos «Source code» de GitHub solo contienen la documentación.
